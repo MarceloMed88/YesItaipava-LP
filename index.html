@@ -147,7 +147,7 @@ a[href^="https://wa.me"]:hover svg:last-child{transform:translateX(5px)}
 
 <!-- End Google Tag Manager (noscript) -->
 <div id="dc-root"><div class="sc-host" data-sc-name="index-final"><div style="background: rgb(255, 255, 255); overflow-x: clip;"><header style="position: sticky; top: 0px; z-index: 20; background: rgb(255, 255, 255); border-bottom: 1px solid rgb(233, 236, 240);">
-  <button id="yi-promo" type="button" aria-label="Ver a oferta de dezembro">Só em dezembro: <b>30% em todas as mensalidades, até o fim do curso</b> · <u>Ver oferta</u></button>
+  <button id="yi-promo" type="button" aria-label="Ver a oferta de janeiro">Só em janeiro: <b>30% em todas as mensalidades, até o fim do curso</b> · <u>Ver oferta</u></button>
   <div style="max-width: 1440px; margin: 0px auto; height: 79px; padding: 0px clamp(16px, 4.3vw, 62px) 0px clamp(16px, 7vw, 101px); display: flex; align-items: center; gap: 20px;">
     <a href="#" style="display: flex; align-items: center; gap: 14px; flex: 0 0 auto;">
       <img src="assets/logo-yes.webp" alt="YES!" style="height: 46px; width: auto; display: block;">
@@ -403,7 +403,8 @@ além do livro</span></h3>
 
 
 
-<!-- ===== MODAL PROMOÇÃO DEZEMBRO 2026: 30% ATÉ O FIM DO CURSO ===== -->
+<script>(function(){var q=location.search.indexOf('oferta=janeiro')>-1;var dez=!q&&Date.now()<new Date('2026-12-31T00:00:00-03:00').getTime();window.__yiDez=dez;if(!dez)return;function t(sel,html){var e=document.querySelector(sel);if(e)e.innerHTML=html;}document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('yi-promo');if(b){b.setAttribute('aria-label','Ver a oferta de dezembro');b.innerHTML=b.innerHTML.replace('Só em janeiro','Só em dezembro');}t('.yp-stamp','Matrículas 2027 · Dezembro');t('.yp-cal','<b>DEZ</b><i>30</i>');t('.yp-until strong','Só até 30 de dezembro');t('[data-yp-days]','Oferta válida até 30 de dezembro');var s=document.querySelector('.yp-sub');if(s)s.innerHTML=s.innerHTML.replace('29/01','30/12');var f=document.querySelector('.yp-fine');if(f)f.innerHTML=f.innerHTML.replace('29/01/2027','30/12/2026');});})();</script>
+<!-- ===== MODAL PROMOÇÃO (DEZ/2026 E JAN/2027): 30% ATÉ O FIM DO CURSO ===== -->
 <div id="yi-inaug" role="dialog" aria-modal="true" aria-labelledby="yp-title" class="">
   <style>
     #yi-inaug{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(4,25,53,.6);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);font-family:'Outfit',sans-serif;color:#041935;animation:ypFade .25s ease both}
@@ -497,17 +498,17 @@ além do livro</span></h3>
     <div class="yp-hot">
       <span class="yp-grab" aria-hidden="true"></span>
       <img class="yp-logo" src="assets/logo-yes.webp" alt="YES!">
-      <div class="yp-stamp">Matrículas 2027 · Dezembro</div>
+      <div class="yp-stamp">Matrículas 2027 · Janeiro</div>
       <div class="yp-big">30<sup>%</sup></div>
       <div class="yp-biglbl">em <span>todas</span> as mensalidades</div>
       <div class="yp-until">
-        <div class="yp-cal"><b>DEZ</b><i>30</i></div>
-        <p><strong>Só até 30 de dezembro</strong>para matrículas novas</p>
+        <div class="yp-cal"><b>JAN</b><i>29</i></div>
+        <p><strong>Só até 29 de janeiro</strong>para matrículas novas</p>
       </div>
     </div>
     <div class="yp-cool">
       <h2 id="yp-title">O desconto que <em>não acaba</em> em março.</h2>
-      <p class="yp-sub">Matricule seu filho até 30/12 e pague 30% a menos do primeiro ao último mês do curso.</p>
+      <p class="yp-sub">Matricule seu filho até 29/01 e pague 30% a menos do primeiro ao último mês do curso.</p>
       <div class="yp-duel">
         <div class="yp-side yp-them"><span class="yp-k">Desconto comum</span><span class="yp-v"><s>3 meses</s></span></div>
         <div class="yp-side yp-yes"><span class="yp-k">Na YES! Itaipava</span><span class="yp-v">O curso<br>inteiro</span></div>
@@ -518,17 +519,17 @@ além do livro</span></h3>
         Garantir os 30% no WhatsApp
       </a>
       <div class="yp-meta">
-        <span class="yp-left"><span class="yp-dot"></span><span data-yp-days="">Oferta válida até 30 de dezembro</span></span>
+        <span class="yp-left"><span class="yp-dot"></span><span data-yp-days="">Oferta válida até 29 de janeiro</span></span>
         <button class="yp-no" type="button" data-yi-close="">Agora não</button>
       </div>
-      <p class="yp-fine">Válido para novas matrículas feitas até 30/12/2026. Consulte as condições.</p>
+      <p class="yp-fine">Válido para novas matrículas feitas até 29/01/2027. Consulte as condições.</p>
     </div>
   </div>
 </div>
 <script>
 (function(){if(window.__yiPromo)return;window.__yiPromo=1;
   var el=document.getElementById('yi-inaug'); if(!el) return;
-  var DEADLINE=new Date('2026-12-30T23:59:59-03:00').getTime();
+  var DEADLINE=new Date(window.__yiDez?'2026-12-30T23:59:59-03:00':'2027-01-29T23:59:59-03:00').getTime();
   var shown=false;
   function expired(){return Date.now()>DEADLINE;}
   function days(){var n=el.querySelector('[data-yp-days]');if(!n)return;var d=Math.ceil((DEADLINE-Date.now())/86400000);n.textContent=d<=1?'Último dia para garantir':'Faltam '+d+' dias para acabar';}
@@ -544,7 +545,7 @@ além do livro</span></h3>
   document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&el.classList.contains('open'))closeModal();});
 })();
 </script>
-<!-- ===== /MODAL PROMOÇÃO DEZEMBRO ===== -->
+<!-- ===== /MODAL PROMOÇÃO ===== -->
 
 
 <script>
